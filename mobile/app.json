@@ -14,7 +14,7 @@
       "backgroundColor": "#1a1612"
     },
     "ios": {
-      "supportsTablet": true,
+      "supportsTablet": false,
       "bundleIdentifier": "com.connor.stackmerge",
       "buildNumber": "1",
       "infoPlist": {
@@ -38,6 +38,11 @@
     "plugins": [
       "expo-font",
       "expo-localization"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "8c5e668f-e193-45ee-b16a-b0788c82290e"
+      }
+    }
   }
 }
